@@ -1,8 +1,31 @@
 [
   {
+    "id": 25,
+    "started_at": "2026-12-03T05:00:06.476483",
+    "finished_at": "2026-12-03T06:10:12.859470",
+    "status": "partial",
+    "products_scanned": 255,
+    "products_with_prices": 6,
+    "products_out_of_stock": 1,
+    "products_failed": 245,
+    "notes": [
+      "Error: Star Trek Collector Booster Box: parse still failing - No articleRow divs found - CardMarket HTML st",
+      "Error: Star Trek Play Booster Box: parse still failing - No articleRow divs found - CardMarket HTML structu",
+      "Star Trek Collector Booster Box: No articleRow divs found - CardMarket HTML structure may have chang"
+    ],
+    "auto_fix": {
+      "retried": 0,
+      "recovered": 3,
+      "still_failed": 245,
+      "fetch_failures": 0,
+      "parse_failures": 248,
+      "redirect_failures": 0
+    }
+  },
+  {
     "id": 24,
     "started_at": "2026-11-16T05:00:44.813924",
-    "finished_at": "2026-11-16T09:29:53.593427",
+    "finished_at": "2026-11-16T09:30:03.287674",
     "status": "ok",
     "products_scanned": 255,
     "products_with_prices": 245,
@@ -160,22 +183,6 @@
     "notes": [
       "Star Trek Collector Booster Box: Excluded 1 outlier listing(s) from avg_25: [599.99] (range: \u20ac420.82",
       "Star Trek Play Booster Box: Excluded 1 outlier listing(s) from avg_25: [219.9] (range: \u20ac101.12-\u20ac204.",
-      "Matches fixed"
-    ],
-    "auto_fix": null
-  },
-  {
-    "id": 15,
-    "started_at": "2026-10-01T05:00:30.752656",
-    "finished_at": "2026-10-01T07:38:49.141108",
-    "status": "ok",
-    "products_scanned": 255,
-    "products_with_prices": 248,
-    "products_out_of_stock": 7,
-    "products_failed": 0,
-    "notes": [
-      "Star Trek Collector Booster Box: Excluded 1 outlier listing(s) from avg_25: [599.99] (range: \u20ac422.37",
-      "Star Trek Play Booster Box: Excluded 1 outlier listing(s) from avg_25: [219.9] (range: \u20ac89.80-\u20ac218.5",
       "Matches fixed"
     ],
     "auto_fix": null

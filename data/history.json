@@ -167,6 +167,12 @@
         "from_price": 299.0,
         "avg_25_lowest": 350.76,
         "available_items": 47
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 299.0,
+        "avg_25_lowest": 333.83,
+        "available_items": 50
       }
     ]
   },
@@ -338,6 +344,18 @@
         "from_price": 180.0,
         "avg_25_lowest": 236.46,
         "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 172.9,
+        "avg_25_lowest": 228.12,
+        "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 172.9,
+        "avg_25_lowest": 236.18,
+        "available_items": 21
       }
     ]
   },
@@ -509,6 +527,18 @@
         "from_price": 229.0,
         "avg_25_lowest": 248.14,
         "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 215.0,
+        "avg_25_lowest": 259.82,
+        "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 235.0,
+        "avg_25_lowest": 265.38,
+        "available_items": 18
       }
     ]
   },
@@ -677,6 +707,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": null,
         "avg_25_lowest": null,
         "available_items": 0
@@ -851,6 +893,18 @@
         "from_price": 139.0,
         "avg_25_lowest": 159.82,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 145.0,
+        "avg_25_lowest": 162.02,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 145.0,
+        "avg_25_lowest": 162.87,
+        "available_items": 48
       }
     ]
   },
@@ -1033,6 +1087,30 @@
         "scan_date": "2026-11-16",
         "from_price": 248.99,
         "avg_25_lowest": 265.01,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 248.99,
+        "avg_25_lowest": 265.03,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 248.99,
+        "avg_25_lowest": 263.37,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 248.99,
+        "avg_25_lowest": 264.95,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 239.9,
+        "avg_25_lowest": 266.49,
         "available_items": 50
       }
     ]
@@ -1217,6 +1295,30 @@
         "from_price": 89.0,
         "avg_25_lowest": 95.84,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 89.0,
+        "avg_25_lowest": 95.56,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 89.0,
+        "avg_25_lowest": 96.16,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 89.0,
+        "avg_25_lowest": 96.3,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 89.0,
+        "avg_25_lowest": 96.18,
+        "available_items": 50
       }
     ]
   },
@@ -1388,6 +1490,18 @@
         "from_price": 370.0,
         "avg_25_lowest": 624.69,
         "available_items": 10
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 468.0,
+        "avg_25_lowest": 649.44,
+        "available_items": 9
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 469.0,
+        "avg_25_lowest": 672.12,
+        "available_items": 8
       }
     ]
   },
@@ -1729,6 +1843,12 @@
         "scan_date": "2026-11-16",
         "from_price": 185.0,
         "avg_25_lowest": 212.09,
+        "available_items": 42
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 185.0,
+        "avg_25_lowest": 214.97,
         "available_items": 42
       }
     ]
@@ -2420,6 +2540,30 @@
         "from_price": 410.0,
         "avg_25_lowest": 457.5,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 410.0,
+        "avg_25_lowest": 458.74,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 410.0,
+        "avg_25_lowest": 458.09,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 410.0,
+        "avg_25_lowest": 460.45,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 410.0,
+        "avg_25_lowest": 454.93,
+        "available_items": 50
       }
     ]
   },
@@ -2591,6 +2735,18 @@
         "from_price": 440.0,
         "avg_25_lowest": 541.72,
         "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 448.99,
+        "avg_25_lowest": 545.88,
+        "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 469.0,
+        "avg_25_lowest": 554.04,
+        "available_items": 18
       }
     ]
   },
@@ -2774,6 +2930,30 @@
         "from_price": 366.0,
         "avg_25_lowest": 390.11,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 359.64,
+        "avg_25_lowest": 388.61,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 375.0,
+        "avg_25_lowest": 392.24,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 375.0,
+        "avg_25_lowest": 392.52,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 369.95,
+        "avg_25_lowest": 390.28,
+        "available_items": 50
       }
     ]
   },
@@ -2951,6 +3131,30 @@
         "from_price": 111.12,
         "avg_25_lowest": 123.96,
         "available_items": 48
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 111.04,
+        "avg_25_lowest": 123.15,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 109.89,
+        "avg_25_lowest": 122.89,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 104.99,
+        "avg_25_lowest": 121.87,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 104.99,
+        "avg_25_lowest": 122.1,
+        "available_items": 50
       }
     ]
   },
@@ -3134,6 +3338,30 @@
         "from_price": 119.0,
         "avg_25_lowest": 125.72,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 119.0,
+        "avg_25_lowest": 125.76,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 119.0,
+        "avg_25_lowest": 124.62,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 119.0,
+        "avg_25_lowest": 123.66,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 114.9,
+        "avg_25_lowest": 123.37,
+        "available_items": 50
       }
     ]
   },
@@ -3304,6 +3532,18 @@
         "scan_date": "2026-11-16",
         "from_price": 120.0,
         "avg_25_lowest": 146.33,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 124.99,
+        "avg_25_lowest": 146.57,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 124.99,
+        "avg_25_lowest": 146.93,
         "available_items": 50
       }
     ]
@@ -3476,6 +3716,18 @@
         "from_price": 225.0,
         "avg_25_lowest": 272.14,
         "available_items": 40
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 225.0,
+        "avg_25_lowest": 265.26,
+        "available_items": 42
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 225.0,
+        "avg_25_lowest": 268.53,
+        "available_items": 41
       }
     ]
   },
@@ -3830,6 +4082,30 @@
         "from_price": 949.0,
         "avg_25_lowest": 1310.49,
         "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 949.0,
+        "avg_25_lowest": 1447.5,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 949.0,
+        "avg_25_lowest": 1308.63,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 929.9,
+        "avg_25_lowest": 1429.2,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 949.0,
+        "avg_25_lowest": 1443.38,
+        "available_items": 26
       }
     ]
   },
@@ -4013,6 +4289,30 @@
         "from_price": 179.9,
         "avg_25_lowest": 190.07,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 179.97,
+        "avg_25_lowest": 192.22,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 179.97,
+        "avg_25_lowest": 190.4,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 179.95,
+        "avg_25_lowest": 190.33,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 179.95,
+        "avg_25_lowest": 190.63,
+        "available_items": 50
       }
     ]
   },
@@ -4184,6 +4484,18 @@
         "from_price": 149.0,
         "avg_25_lowest": 199.74,
         "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 149.0,
+        "avg_25_lowest": 203.67,
+        "available_items": 15
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 149.0,
+        "avg_25_lowest": 188.0,
+        "available_items": 15
       }
     ]
   },
@@ -4868,6 +5180,18 @@
         "from_price": 240.0,
         "avg_25_lowest": 248.92,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 240.0,
+        "avg_25_lowest": 248.99,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 240.0,
+        "avg_25_lowest": 251.31,
+        "available_items": 50
       }
     ]
   },
@@ -5045,6 +5369,24 @@
         "from_price": 599.0,
         "avg_25_lowest": 678.89,
         "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 580.0,
+        "avg_25_lowest": 653.13,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 580.0,
+        "avg_25_lowest": 645.88,
+        "available_items": 35
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 589.97,
+        "avg_25_lowest": 640.08,
+        "available_items": 36
       }
     ]
   },
@@ -5222,6 +5564,18 @@
         "from_price": 620.0,
         "avg_25_lowest": 742.57,
         "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 620.0,
+        "avg_25_lowest": 742.75,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 620.0,
+        "avg_25_lowest": 739.74,
+        "available_items": 22
       }
     ]
   },
@@ -5392,6 +5746,24 @@
         "scan_date": "2026-11-16",
         "from_price": 299.98,
         "avg_25_lowest": 342.78,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 299.98,
+        "avg_25_lowest": 332.7,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 294.98,
+        "avg_25_lowest": 336.5,
+        "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 299.99,
+        "avg_25_lowest": 339.79,
         "available_items": 25
       }
     ]
@@ -5570,6 +5942,24 @@
         "from_price": 319.95,
         "avg_25_lowest": 358.67,
         "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 320.0,
+        "avg_25_lowest": 374.54,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 320.0,
+        "avg_25_lowest": 374.62,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 320.0,
+        "avg_25_lowest": 382.45,
+        "available_items": 21
       }
     ]
   },
@@ -5741,6 +6131,30 @@
         "from_price": 549.9,
         "avg_25_lowest": 632.51,
         "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 549.9,
+        "avg_25_lowest": 636.17,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 549.9,
+        "avg_25_lowest": 635.69,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 549.69,
+        "avg_25_lowest": 606.31,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 519.9,
+        "avg_25_lowest": 591.32,
+        "available_items": 27
       }
     ]
   },
@@ -5918,6 +6332,30 @@
         "from_price": 397.0,
         "avg_25_lowest": 486.08,
         "available_items": 14
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 397.0,
+        "avg_25_lowest": 522.53,
+        "available_items": 13
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 397.0,
+        "avg_25_lowest": 526.95,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 397.0,
+        "avg_25_lowest": 526.95,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 397.0,
+        "avg_25_lowest": 472.74,
+        "available_items": 15
       }
     ]
   },
@@ -6095,6 +6533,30 @@
         "from_price": 539.98,
         "avg_25_lowest": 660.75,
         "available_items": 17
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 539.98,
+        "avg_25_lowest": 660.13,
+        "available_items": 17
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 548.0,
+        "avg_25_lowest": 683.72,
+        "available_items": 15
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 400.0,
+        "avg_25_lowest": 664.8,
+        "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 400.0,
+        "avg_25_lowest": 664.8,
+        "available_items": 16
       }
     ]
   },
@@ -6266,6 +6728,12 @@
         "from_price": 585.0,
         "avg_25_lowest": 643.74,
         "available_items": 4
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 585.0,
+        "avg_25_lowest": 661.65,
+        "available_items": 3
       }
     ]
   },
@@ -6437,6 +6905,18 @@
         "from_price": 157.46,
         "avg_25_lowest": 186.51,
         "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 158.0,
+        "avg_25_lowest": 183.21,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 158.0,
+        "avg_25_lowest": 181.82,
+        "available_items": 22
       }
     ]
   },
@@ -6608,6 +7088,18 @@
         "from_price": 169.99,
         "avg_25_lowest": 220.0,
         "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 169.99,
+        "avg_25_lowest": 212.76,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 169.99,
+        "avg_25_lowest": 223.24,
+        "available_items": 27
       }
     ]
   },
@@ -6778,6 +7270,18 @@
         "scan_date": "2026-11-16",
         "from_price": 112.99,
         "avg_25_lowest": 146.29,
+        "available_items": 36
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 127.46,
+        "avg_25_lowest": 146.25,
+        "available_items": 37
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 135.0,
+        "avg_25_lowest": 147.85,
         "available_items": 36
       }
     ]
@@ -6950,6 +7454,18 @@
         "from_price": 99.95,
         "avg_25_lowest": 125.35,
         "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 100.0,
+        "avg_25_lowest": 125.75,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 110.0,
+        "avg_25_lowest": 126.23,
+        "available_items": 47
       }
     ]
   },
@@ -7120,6 +7636,18 @@
         "scan_date": "2026-11-16",
         "from_price": 410.0,
         "avg_25_lowest": 448.68,
+        "available_items": 36
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 410.0,
+        "avg_25_lowest": 449.95,
+        "available_items": 35
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 410.0,
+        "avg_25_lowest": 444.32,
         "available_items": 36
       }
     ]
@@ -7292,6 +7820,18 @@
         "from_price": 105.0,
         "avg_25_lowest": 147.21,
         "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 120.0,
+        "avg_25_lowest": 151.65,
+        "available_items": 38
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 120.0,
+        "avg_25_lowest": 151.61,
+        "available_items": 40
       }
     ]
   },
@@ -7463,6 +8003,18 @@
         "from_price": 235.0,
         "avg_25_lowest": 306.99,
         "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 265.0,
+        "avg_25_lowest": 314.83,
+        "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 265.0,
+        "avg_25_lowest": 319.79,
+        "available_items": 17
       }
     ]
   },
@@ -7976,6 +8528,24 @@
         "from_price": 524.99,
         "avg_25_lowest": 594.42,
         "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 524.99,
+        "avg_25_lowest": 598.5,
+        "available_items": 42
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 524.99,
+        "avg_25_lowest": 594.42,
+        "available_items": 44
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 524.99,
+        "avg_25_lowest": 617.14,
+        "available_items": 39
       }
     ]
   },
@@ -8147,6 +8717,24 @@
         "from_price": 125.99,
         "avg_25_lowest": 153.02,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 140.0,
+        "avg_25_lowest": 155.63,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 140.0,
+        "avg_25_lowest": 155.91,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 140.0,
+        "avg_25_lowest": 158.39,
+        "available_items": 49
       }
     ]
   },
@@ -8324,6 +8912,30 @@
         "from_price": 450.0,
         "avg_25_lowest": 573.19,
         "available_items": 41
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 450.0,
+        "avg_25_lowest": 579.63,
+        "available_items": 40
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 495.0,
+        "avg_25_lowest": 582.63,
+        "available_items": 40
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 450.0,
+        "avg_25_lowest": 554.94,
+        "available_items": 44
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 450.0,
+        "avg_25_lowest": 552.66,
+        "available_items": 47
       }
     ]
   },
@@ -8501,6 +9113,30 @@
         "from_price": 229.9,
         "avg_25_lowest": 256.39,
         "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 228.0,
+        "avg_25_lowest": 255.11,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 229.9,
+        "avg_25_lowest": 258.43,
+        "available_items": 48
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 229.9,
+        "avg_25_lowest": 261.43,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 240.0,
+        "avg_25_lowest": 264.69,
+        "available_items": 46
       }
     ]
   },
@@ -8677,6 +9313,24 @@
         "scan_date": "2026-11-16",
         "from_price": 275.0,
         "avg_25_lowest": 300.03,
+        "available_items": 47
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 275.0,
+        "avg_25_lowest": 300.23,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 275.0,
+        "avg_25_lowest": 297.67,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 275.0,
+        "avg_25_lowest": 304.34,
         "available_items": 47
       }
     ]
@@ -8855,6 +9509,24 @@
         "from_price": 159.9,
         "avg_25_lowest": 203.49,
         "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 139.9,
+        "avg_25_lowest": 199.97,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 139.9,
+        "avg_25_lowest": 196.62,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 139.9,
+        "avg_25_lowest": 196.24,
+        "available_items": 29
       }
     ]
   },
@@ -9031,6 +9703,24 @@
         "scan_date": "2026-11-16",
         "from_price": 79.99,
         "avg_25_lowest": 92.79,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 79.99,
+        "avg_25_lowest": 92.79,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 79.99,
+        "avg_25_lowest": 92.66,
+        "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 78.99,
+        "avg_25_lowest": 94.65,
         "available_items": 21
       }
     ]
@@ -9209,6 +9899,24 @@
         "from_price": 199.9,
         "avg_25_lowest": 245.7,
         "available_items": 15
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 199.9,
+        "avg_25_lowest": 245.91,
+        "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 199.9,
+        "avg_25_lowest": 245.93,
+        "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 199.9,
+        "avg_25_lowest": 248.54,
+        "available_items": 16
       }
     ]
   },
@@ -9380,6 +10088,18 @@
         "from_price": 702.0,
         "avg_25_lowest": 935.94,
         "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 689.51,
+        "avg_25_lowest": 824.29,
+        "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 702.0,
+        "avg_25_lowest": 825.13,
+        "available_items": 26
       }
     ]
   },
@@ -9557,6 +10277,24 @@
         "from_price": 385.0,
         "avg_25_lowest": 425.88,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 385.0,
+        "avg_25_lowest": 432.48,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 384.99,
+        "avg_25_lowest": 433.8,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 384.99,
+        "avg_25_lowest": 435.8,
+        "available_items": 48
       }
     ]
   },
@@ -9734,6 +10472,24 @@
         "from_price": 350.0,
         "avg_25_lowest": 373.82,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 350.0,
+        "avg_25_lowest": 377.93,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 344.0,
+        "avg_25_lowest": 377.82,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 350.0,
+        "avg_25_lowest": 378.28,
+        "available_items": 50
       }
     ]
   },
@@ -9902,6 +10658,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 124.89,
+        "avg_25_lowest": 163.97,
+        "available_items": 18
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 124.89,
+        "avg_25_lowest": 162.71,
+        "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 124.89,
         "avg_25_lowest": 163.97,
         "available_items": 18
@@ -10076,6 +10844,18 @@
         "from_price": 170.0,
         "avg_25_lowest": 200.11,
         "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 160.0,
+        "avg_25_lowest": 200.07,
+        "available_items": 33
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 160.0,
+        "avg_25_lowest": 198.39,
+        "available_items": 33
       }
     ]
   },
@@ -10259,6 +11039,30 @@
         "from_price": 560.0,
         "avg_25_lowest": 657.14,
         "available_items": 35
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 599.0,
+        "avg_25_lowest": 673.73,
+        "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 599.0,
+        "avg_25_lowest": 682.13,
+        "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 580.0,
+        "avg_25_lowest": 679.13,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 580.0,
+        "avg_25_lowest": 676.16,
+        "available_items": 31
       }
     ]
   },
@@ -10442,6 +11246,30 @@
         "from_price": 129.99,
         "avg_25_lowest": 164.45,
         "available_items": 47
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 145.0,
+        "avg_25_lowest": 163.56,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 140.0,
+        "avg_25_lowest": 164.19,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 149.9,
+        "avg_25_lowest": 167.96,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 149.9,
+        "avg_25_lowest": 170.4,
+        "available_items": 39
       }
     ]
   },
@@ -10625,6 +11453,24 @@
         "from_price": 650.0,
         "avg_25_lowest": 710.25,
         "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 649.0,
+        "avg_25_lowest": 705.41,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 649.0,
+        "avg_25_lowest": 700.77,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 649.0,
+        "avg_25_lowest": 693.4,
+        "available_items": 50
       }
     ]
   },
@@ -10807,6 +11653,30 @@
         "scan_date": "2026-11-16",
         "from_price": 194.95,
         "avg_25_lowest": 217.27,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 198.95,
+        "avg_25_lowest": 216.32,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 199.0,
+        "avg_25_lowest": 220.46,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 199.0,
+        "avg_25_lowest": 218.58,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 198.0,
+        "avg_25_lowest": 216.05,
         "available_items": 50
       }
     ]
@@ -11150,6 +12020,18 @@
         "from_price": 187.9,
         "avg_25_lowest": 206.31,
         "available_items": 41
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 187.9,
+        "avg_25_lowest": 207.63,
+        "available_items": 41
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 187.9,
+        "avg_25_lowest": 208.79,
+        "available_items": 38
       }
     ]
   },
@@ -11321,6 +12203,18 @@
         "from_price": 330.0,
         "avg_25_lowest": 381.58,
         "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 330.0,
+        "avg_25_lowest": 374.93,
+        "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 340.0,
+        "avg_25_lowest": 376.98,
+        "available_items": 32
       }
     ]
   },
@@ -11491,6 +12385,18 @@
         "scan_date": "2026-11-16",
         "from_price": 599.99,
         "avg_25_lowest": 760.33,
+        "available_items": 14
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 640.0,
+        "avg_25_lowest": 760.92,
+        "available_items": 14
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 640.0,
+        "avg_25_lowest": 773.12,
         "available_items": 14
       }
     ]
@@ -12011,6 +12917,30 @@
         "from_price": 1290.0,
         "avg_25_lowest": 1627.19,
         "available_items": 38
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 1290.0,
+        "avg_25_lowest": 1642.27,
+        "available_items": 37
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 1290.0,
+        "avg_25_lowest": 1605.76,
+        "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 1290.0,
+        "avg_25_lowest": 1616.02,
+        "available_items": 37
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1290.0,
+        "avg_25_lowest": 1595.15,
+        "available_items": 36
       }
     ]
   },
@@ -12182,6 +13112,12 @@
         "from_price": 160.0,
         "avg_25_lowest": 188.61,
         "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 150.0,
+        "avg_25_lowest": 185.07,
+        "available_items": 28
       }
     ]
   },
@@ -12707,6 +13643,30 @@
         "from_price": 1275.0,
         "avg_25_lowest": 1347.02,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 1200.0,
+        "avg_25_lowest": 1339.74,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 1200.0,
+        "avg_25_lowest": 1332.74,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 1250.0,
+        "avg_25_lowest": 1351.58,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1250.0,
+        "avg_25_lowest": 1367.3,
+        "available_items": 50
       }
     ]
   },
@@ -12889,6 +13849,30 @@
         "scan_date": "2026-11-16",
         "from_price": 167.9,
         "avg_25_lowest": 175.32,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 167.9,
+        "avg_25_lowest": 174.52,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 167.9,
+        "avg_25_lowest": 174.35,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 169.85,
+        "avg_25_lowest": 177.21,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 169.0,
+        "avg_25_lowest": 177.38,
         "available_items": 50
       }
     ]
@@ -13073,6 +14057,30 @@
         "from_price": 700.0,
         "avg_25_lowest": 831.03,
         "available_items": 38
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 700.0,
+        "avg_25_lowest": 828.72,
+        "available_items": 38
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 699.0,
+        "avg_25_lowest": 819.54,
+        "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 698.99,
+        "avg_25_lowest": 798.37,
+        "available_items": 41
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 698.99,
+        "avg_25_lowest": 782.16,
+        "available_items": 41
       }
     ]
   },
@@ -13256,6 +14264,30 @@
         "from_price": 83.0,
         "avg_25_lowest": 92.85,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 87.0,
+        "avg_25_lowest": 93.52,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 87.0,
+        "avg_25_lowest": 94.5,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 87.0,
+        "avg_25_lowest": 94.19,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 89.89,
+        "avg_25_lowest": 95.62,
+        "available_items": 50
       }
     ]
   },
@@ -13438,6 +14470,30 @@
         "scan_date": "2026-11-16",
         "from_price": 118.99,
         "avg_25_lowest": 132.74,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 118.99,
+        "avg_25_lowest": 132.73,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 118.99,
+        "avg_25_lowest": 133.73,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 118.99,
+        "avg_25_lowest": 133.96,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 114.9,
+        "avg_25_lowest": 135.62,
         "available_items": 50
       }
     ]
@@ -13781,6 +14837,12 @@
         "from_price": 1000.0,
         "avg_25_lowest": 1554.4,
         "available_items": 5
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1000.0,
+        "avg_25_lowest": 1554.4,
+        "available_items": 5
       }
     ]
   },
@@ -13951,6 +15013,18 @@
         "scan_date": "2026-11-16",
         "from_price": 138.0,
         "avg_25_lowest": 181.13,
+        "available_items": 18
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 138.0,
+        "avg_25_lowest": 179.18,
+        "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 138.0,
+        "avg_25_lowest": 184.64,
         "available_items": 18
       }
     ]
@@ -14294,6 +15368,18 @@
         "from_price": 96.0,
         "avg_25_lowest": 117.62,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 96.0,
+        "avg_25_lowest": 118.74,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 99.0,
+        "avg_25_lowest": 120.19,
+        "available_items": 50
       }
     ]
   },
@@ -14465,6 +15551,18 @@
         "from_price": null,
         "avg_25_lowest": null,
         "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 59.5,
+        "avg_25_lowest": 62.12,
+        "available_items": 4
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 59.5,
+        "avg_25_lowest": 62.12,
+        "available_items": 4
       }
     ]
   },
@@ -14807,6 +15905,18 @@
         "from_price": 147.75,
         "avg_25_lowest": 177.15,
         "available_items": 44
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 159.0,
+        "avg_25_lowest": 174.79,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 159.0,
+        "avg_25_lowest": 176.19,
+        "available_items": 48
       }
     ]
   },
@@ -15149,6 +16259,12 @@
         "from_price": 245.0,
         "avg_25_lowest": 309.55,
         "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 245.0,
+        "avg_25_lowest": 311.78,
+        "available_items": 26
       }
     ]
   },
@@ -15320,6 +16436,18 @@
         "from_price": 499.9,
         "avg_25_lowest": 587.77,
         "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 499.9,
+        "avg_25_lowest": 603.35,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 499.9,
+        "avg_25_lowest": 590.91,
+        "available_items": 31
       }
     ]
   },
@@ -15491,6 +16619,18 @@
         "from_price": 169.0,
         "avg_25_lowest": 185.65,
         "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 174.75,
+        "avg_25_lowest": 188.72,
+        "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 174.75,
+        "avg_25_lowest": 190.09,
+        "available_items": 42
       }
     ]
   },
@@ -15659,6 +16799,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 59.9,
+        "avg_25_lowest": 62.6,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 59.9,
+        "avg_25_lowest": 62.6,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 59.9,
         "avg_25_lowest": 62.6,
         "available_items": 3
@@ -15833,6 +16985,18 @@
         "from_price": 529.0,
         "avg_25_lowest": 806.08,
         "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 529.0,
+        "avg_25_lowest": 801.03,
+        "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 529.0,
+        "avg_25_lowest": 818.93,
+        "available_items": 22
       }
     ]
   },
@@ -16016,6 +17180,30 @@
         "from_price": 399.9,
         "avg_25_lowest": 442.14,
         "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 399.9,
+        "avg_25_lowest": 436.92,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 399.9,
+        "avg_25_lowest": 434.32,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 399.9,
+        "avg_25_lowest": 433.61,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 399.9,
+        "avg_25_lowest": 435.12,
+        "available_items": 50
       }
     ]
   },
@@ -16199,6 +17387,30 @@
         "from_price": 219.9,
         "avg_25_lowest": 262.92,
         "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 219.9,
+        "avg_25_lowest": 258.26,
+        "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 219.9,
+        "avg_25_lowest": 253.19,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 219.9,
+        "avg_25_lowest": 253.02,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 219.9,
+        "avg_25_lowest": 261.78,
+        "available_items": 24
       }
     ]
   },
@@ -16370,6 +17582,18 @@
         "from_price": 220.0,
         "avg_25_lowest": 260.59,
         "available_items": 40
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 229.9,
+        "avg_25_lowest": 262.71,
+        "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 219.9,
+        "avg_25_lowest": 254.51,
+        "available_items": 43
       }
     ]
   },
@@ -16540,6 +17764,18 @@
         "scan_date": "2026-11-16",
         "from_price": 109.9,
         "avg_25_lowest": 158.93,
+        "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 109.9,
+        "avg_25_lowest": 150.54,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 109.9,
+        "avg_25_lowest": 154.17,
         "available_items": 27
       }
     ]
@@ -16712,6 +17948,18 @@
         "from_price": 135.0,
         "avg_25_lowest": 192.16,
         "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 135.0,
+        "avg_25_lowest": 197.91,
+        "available_items": 14
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 179.9,
+        "avg_25_lowest": 203.81,
+        "available_items": 17
       }
     ]
   },
@@ -16880,6 +18128,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": null,
         "avg_25_lowest": null,
         "available_items": 0
@@ -17054,6 +18314,12 @@
         "from_price": 199.0,
         "avg_25_lowest": 214.32,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 195.0,
+        "avg_25_lowest": 214.43,
+        "available_items": 50
       }
     ]
   },
@@ -17225,6 +18491,18 @@
         "from_price": 95.0,
         "avg_25_lowest": 128.81,
         "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 100.0,
+        "avg_25_lowest": 129.4,
+        "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 100.0,
+        "avg_25_lowest": 131.83,
+        "available_items": 40
       }
     ]
   },
@@ -17396,6 +18674,18 @@
         "from_price": 140.0,
         "avg_25_lowest": 186.8,
         "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 127.9,
+        "avg_25_lowest": 185.61,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 127.9,
+        "avg_25_lowest": 188.93,
+        "available_items": 23
       }
     ]
   },
@@ -17564,6 +18854,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 199.9,
+        "avg_25_lowest": 199.9,
+        "available_items": 1
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 199.9,
+        "avg_25_lowest": 199.9,
+        "available_items": 1
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 199.9,
         "avg_25_lowest": 199.9,
         "available_items": 1
@@ -17909,6 +19211,18 @@
         "from_price": 132.99,
         "avg_25_lowest": 176.06,
         "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 132.99,
+        "avg_25_lowest": 171.1,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 132.99,
+        "avg_25_lowest": 168.58,
+        "available_items": 32
       }
     ]
   },
@@ -18080,6 +19394,18 @@
         "from_price": 149.9,
         "avg_25_lowest": 192.39,
         "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 149.9,
+        "avg_25_lowest": 188.79,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 149.9,
+        "avg_25_lowest": 189.91,
+        "available_items": 29
       }
     ]
   },
@@ -18422,6 +19748,18 @@
         "from_price": 90.0,
         "avg_25_lowest": 111.33,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 90.0,
+        "avg_25_lowest": 111.61,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 90.0,
+        "avg_25_lowest": 111.51,
+        "available_items": 50
       }
     ]
   },
@@ -18599,6 +19937,30 @@
         "from_price": 180.0,
         "avg_25_lowest": 223.19,
         "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 180.0,
+        "avg_25_lowest": 223.64,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 180.0,
+        "avg_25_lowest": 222.83,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 180.0,
+        "avg_25_lowest": 222.85,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 180.0,
+        "avg_25_lowest": 223.52,
+        "available_items": 24
       }
     ]
   },
@@ -18769,6 +20131,18 @@
         "scan_date": "2026-11-16",
         "from_price": 329.95,
         "avg_25_lowest": 366.45,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 329.95,
+        "avg_25_lowest": 366.62,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 329.95,
+        "avg_25_lowest": 366.42,
         "available_items": 50
       }
     ]
@@ -18941,6 +20315,18 @@
         "from_price": 359.9,
         "avg_25_lowest": 439.57,
         "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 359.9,
+        "avg_25_lowest": 414.68,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 339.9,
+        "avg_25_lowest": 416.04,
+        "available_items": 29
       }
     ]
   },
@@ -19112,6 +20498,18 @@
         "from_price": 169.9,
         "avg_25_lowest": 196.95,
         "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 170.0,
+        "avg_25_lowest": 207.19,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 170.0,
+        "avg_25_lowest": 206.89,
+        "available_items": 26
       }
     ]
   },
@@ -19282,6 +20680,12 @@
         "scan_date": "2026-11-16",
         "from_price": 189.9,
         "avg_25_lowest": 244.75,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 199.9,
+        "avg_25_lowest": 250.92,
         "available_items": 21
       }
     ]
@@ -19454,6 +20858,18 @@
         "from_price": 74.99,
         "avg_25_lowest": 74.99,
         "available_items": 1
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 100.0,
+        "avg_25_lowest": 100.0,
+        "available_items": 1
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 100.0,
+        "avg_25_lowest": 100.0,
+        "available_items": 1
       }
     ]
   },
@@ -19624,6 +21040,18 @@
         "scan_date": "2026-11-16",
         "from_price": 430.0,
         "avg_25_lowest": 470.5,
+        "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 430.0,
+        "avg_25_lowest": 478.05,
+        "available_items": 41
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 420.0,
+        "avg_25_lowest": 477.61,
         "available_items": 43
       }
     ]
@@ -19796,6 +21224,12 @@
         "from_price": 179.0,
         "avg_25_lowest": 196.0,
         "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 180.0,
+        "avg_25_lowest": 199.09,
+        "available_items": 44
       }
     ]
   },
@@ -19967,6 +21401,18 @@
         "from_price": 229.99,
         "avg_25_lowest": 257.65,
         "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 230.0,
+        "avg_25_lowest": 257.59,
+        "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 230.0,
+        "avg_25_lowest": 257.94,
+        "available_items": 42
       }
     ]
   },
@@ -20135,6 +21581,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": null,
         "avg_25_lowest": null,
         "available_items": 0
@@ -20308,6 +21766,18 @@
         "scan_date": "2026-11-16",
         "from_price": 134.0,
         "avg_25_lowest": 148.06,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 134.0,
+        "avg_25_lowest": 147.82,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 134.0,
+        "avg_25_lowest": 147.66,
         "available_items": 50
       }
     ]
@@ -21164,6 +22634,18 @@
         "from_price": 1200.0,
         "avg_25_lowest": 2419.95,
         "available_items": 6
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 1200.0,
+        "avg_25_lowest": 2449.11,
+        "available_items": 6
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1649.99,
+        "avg_25_lowest": 2698.94,
+        "available_items": 5
       }
     ]
   },
@@ -21346,6 +22828,30 @@
         "scan_date": "2026-11-16",
         "from_price": 344.99,
         "avg_25_lowest": 358.65,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 344.99,
+        "avg_25_lowest": 360.56,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 344.99,
+        "avg_25_lowest": 361.33,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 340.0,
+        "avg_25_lowest": 356.45,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 340.0,
+        "avg_25_lowest": 355.9,
         "available_items": 50
       }
     ]
@@ -21530,6 +23036,30 @@
         "from_price": 102.0,
         "avg_25_lowest": 113.5,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 100.0,
+        "avg_25_lowest": 111.62,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 102.0,
+        "avg_25_lowest": 111.21,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 102.0,
+        "avg_25_lowest": 111.79,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 102.0,
+        "avg_25_lowest": 112.46,
+        "available_items": 50
       }
     ]
   },
@@ -21700,6 +23230,18 @@
         "scan_date": "2026-11-16",
         "from_price": 444.44,
         "avg_25_lowest": 562.23,
+        "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 444.44,
+        "avg_25_lowest": 555.03,
+        "available_items": 9
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 444.44,
+        "avg_25_lowest": 562.73,
         "available_items": 8
       }
     ]
@@ -21872,6 +23414,18 @@
         "from_price": 382.45,
         "avg_25_lowest": 446.06,
         "available_items": 6
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 382.45,
+        "avg_25_lowest": 446.06,
+        "available_items": 6
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 399.99,
+        "avg_25_lowest": 453.15,
+        "available_items": 6
       }
     ]
   },
@@ -22043,6 +23597,18 @@
         "from_price": 249.99,
         "avg_25_lowest": 288.62,
         "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 249.99,
+        "avg_25_lowest": 285.33,
+        "available_items": 9
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 249.99,
+        "avg_25_lowest": 288.66,
+        "available_items": 9
       }
     ]
   },
@@ -22214,6 +23780,18 @@
         "from_price": 213.0,
         "avg_25_lowest": 274.58,
         "available_items": 10
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 213.0,
+        "avg_25_lowest": 274.58,
+        "available_items": 10
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 213.0,
+        "avg_25_lowest": 283.43,
+        "available_items": 9
       }
     ]
   },
@@ -22385,6 +23963,18 @@
         "from_price": 179.95,
         "avg_25_lowest": 221.47,
         "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 179.95,
+        "avg_25_lowest": 221.47,
+        "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 199.8,
+        "avg_25_lowest": 224.23,
+        "available_items": 15
       }
     ]
   },
@@ -22555,6 +24145,18 @@
         "scan_date": "2026-11-16",
         "from_price": 199.0,
         "avg_25_lowest": 234.64,
+        "available_items": 17
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 199.0,
+        "avg_25_lowest": 234.64,
+        "available_items": 17
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 199.0,
+        "avg_25_lowest": 235.11,
         "available_items": 17
       }
     ]
@@ -22727,6 +24329,18 @@
         "from_price": 123.99,
         "avg_25_lowest": 165.45,
         "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 123.99,
+        "avg_25_lowest": 173.17,
+        "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 123.99,
+        "avg_25_lowest": 165.58,
+        "available_items": 20
       }
     ]
   },
@@ -22904,6 +24518,30 @@
         "from_price": 145.0,
         "avg_25_lowest": 201.66,
         "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 144.0,
+        "avg_25_lowest": 198.64,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 144.0,
+        "avg_25_lowest": 199.57,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 144.0,
+        "avg_25_lowest": 197.27,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 139.99,
+        "avg_25_lowest": 189.64,
+        "available_items": 26
       }
     ]
   },
@@ -23080,6 +24718,24 @@
         "scan_date": "2026-11-16",
         "from_price": 70.0,
         "avg_25_lowest": 88.06,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 70.0,
+        "avg_25_lowest": 88.06,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 70.0,
+        "avg_25_lowest": 87.9,
+        "available_items": 11
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 70.0,
+        "avg_25_lowest": 87.65,
         "available_items": 12
       }
     ]
@@ -23258,6 +24914,30 @@
         "from_price": 700.0,
         "avg_25_lowest": 775.28,
         "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 700.0,
+        "avg_25_lowest": 780.48,
+        "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 700.0,
+        "avg_25_lowest": 767.92,
+        "available_items": 35
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 699.69,
+        "avg_25_lowest": 762.31,
+        "available_items": 36
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 699.69,
+        "avg_25_lowest": 752.16,
+        "available_items": 34
       }
     ]
   },
@@ -23435,6 +25115,24 @@
         "from_price": 179.9,
         "avg_25_lowest": 266.06,
         "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 179.9,
+        "avg_25_lowest": 270.05,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 179.9,
+        "avg_25_lowest": 259.2,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 179.9,
+        "avg_25_lowest": 261.21,
+        "available_items": 32
       }
     ]
   },
@@ -23612,6 +25310,36 @@
         "from_price": 60.0,
         "avg_25_lowest": 83.94,
         "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 60.0,
+        "avg_25_lowest": 86.94,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 60.0,
+        "avg_25_lowest": 86.37,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 60.0,
+        "avg_25_lowest": 86.38,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 60.0,
+        "avg_25_lowest": 86.62,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 64.9,
+        "avg_25_lowest": 87.74,
+        "available_items": 25
       }
     ]
   },
@@ -23788,6 +25516,30 @@
         "scan_date": "2026-11-16",
         "from_price": 145.0,
         "avg_25_lowest": 175.75,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 145.0,
+        "avg_25_lowest": 173.96,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 145.0,
+        "avg_25_lowest": 174.16,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 140.0,
+        "avg_25_lowest": 170.18,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 140.0,
+        "avg_25_lowest": 171.27,
         "available_items": 50
       }
     ]
@@ -23972,6 +25724,24 @@
         "from_price": 340.0,
         "avg_25_lowest": 351.27,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 335.0,
+        "avg_25_lowest": 350.68,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 335.0,
+        "avg_25_lowest": 350.07,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 325.99,
+        "avg_25_lowest": 346.69,
+        "available_items": 50
       }
     ]
   },
@@ -24154,6 +25924,24 @@
         "scan_date": "2026-11-16",
         "from_price": 96.0,
         "avg_25_lowest": 108.72,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 95.0,
+        "avg_25_lowest": 108.44,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 89.99,
+        "avg_25_lowest": 107.18,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 95.0,
+        "avg_25_lowest": 108.23,
         "available_items": 50
       }
     ]
@@ -24338,6 +26126,30 @@
         "from_price": 88.9,
         "avg_25_lowest": 94.94,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 88.9,
+        "avg_25_lowest": 95.54,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 88.9,
+        "avg_25_lowest": 96.05,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 90.0,
+        "avg_25_lowest": 96.25,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 94.98,
+        "avg_25_lowest": 98.19,
+        "available_items": 50
       }
     ]
   },
@@ -24520,6 +26332,30 @@
         "scan_date": "2026-11-16",
         "from_price": 365.0,
         "avg_25_lowest": 373.65,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 350.0,
+        "avg_25_lowest": 370.67,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 358.0,
+        "avg_25_lowest": 370.89,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 355.0,
+        "avg_25_lowest": 370.14,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 325.0,
+        "avg_25_lowest": 366.31,
         "available_items": 50
       }
     ]
@@ -24704,6 +26540,30 @@
         "from_price": 89.0,
         "avg_25_lowest": 97.99,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 89.0,
+        "avg_25_lowest": 98.07,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 89.0,
+        "avg_25_lowest": 97.95,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 86.0,
+        "avg_25_lowest": 96.48,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 89.0,
+        "avg_25_lowest": 97.76,
+        "available_items": 50
       }
     ]
   },
@@ -24874,6 +26734,24 @@
         "scan_date": "2026-11-16",
         "from_price": 199.99,
         "avg_25_lowest": 244.49,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 200.0,
+        "avg_25_lowest": 245.74,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 200.0,
+        "avg_25_lowest": 244.64,
+        "available_items": 35
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 200.0,
+        "avg_25_lowest": 244.22,
         "available_items": 34
       }
     ]
@@ -25559,6 +27437,18 @@
         "from_price": 549.99,
         "avg_25_lowest": 622.48,
         "available_items": 11
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 549.99,
+        "avg_25_lowest": 622.48,
+        "available_items": 11
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 549.99,
+        "avg_25_lowest": 619.98,
+        "available_items": 10
       }
     ]
   },
@@ -25729,6 +27619,18 @@
         "scan_date": "2026-11-16",
         "from_price": 240.0,
         "avg_25_lowest": 259.38,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 240.0,
+        "avg_25_lowest": 259.38,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 240.0,
+        "avg_25_lowest": 261.61,
         "available_items": 50
       }
     ]
@@ -25901,6 +27803,12 @@
         "from_price": 449.99,
         "avg_25_lowest": 510.7,
         "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 449.99,
+        "avg_25_lowest": 533.41,
+        "available_items": 35
       }
     ]
   },
@@ -26071,6 +27979,18 @@
         "scan_date": "2026-11-16",
         "from_price": 250.0,
         "avg_25_lowest": 287.16,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 269.95,
+        "avg_25_lowest": 289.06,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 275.0,
+        "avg_25_lowest": 292.46,
         "available_items": 50
       }
     ]
@@ -26243,6 +28163,24 @@
         "from_price": 314.96,
         "avg_25_lowest": 358.17,
         "available_items": 38
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 314.96,
+        "avg_25_lowest": 354.17,
+        "available_items": 40
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 299.9,
+        "avg_25_lowest": 354.88,
+        "available_items": 39
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 324.99,
+        "avg_25_lowest": 359.49,
+        "available_items": 40
       }
     ]
   },
@@ -26420,6 +28358,30 @@
         "from_price": 799.9,
         "avg_25_lowest": 987.01,
         "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 799.9,
+        "avg_25_lowest": 991.03,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 799.9,
+        "avg_25_lowest": 923.51,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 799.9,
+        "avg_25_lowest": 923.48,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 799.9,
+        "avg_25_lowest": 917.98,
+        "available_items": 30
       }
     ]
   },
@@ -26597,6 +28559,30 @@
         "from_price": 270.0,
         "avg_25_lowest": 297.74,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 270.0,
+        "avg_25_lowest": 297.38,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 270.0,
+        "avg_25_lowest": 297.45,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 270.0,
+        "avg_25_lowest": 297.16,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 249.9,
+        "avg_25_lowest": 296.63,
+        "available_items": 50
       }
     ]
   },
@@ -26768,6 +28754,18 @@
         "from_price": 325.0,
         "avg_25_lowest": 371.9,
         "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 325.0,
+        "avg_25_lowest": 368.32,
+        "available_items": 47
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 330.0,
+        "avg_25_lowest": 374.95,
+        "available_items": 46
       }
     ]
   },
@@ -26939,6 +28937,12 @@
         "from_price": 235.0,
         "avg_25_lowest": 283.18,
         "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 248.8,
+        "avg_25_lowest": 291.22,
+        "available_items": 29
       }
     ]
   },
@@ -27110,6 +29114,18 @@
         "from_price": 230.0,
         "avg_25_lowest": 257.92,
         "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 230.0,
+        "avg_25_lowest": 259.15,
+        "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 230.0,
+        "avg_25_lowest": 263.63,
+        "available_items": 44
       }
     ]
   },
@@ -27281,6 +29297,18 @@
         "from_price": 575.0,
         "avg_25_lowest": 760.2,
         "available_items": 10
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 575.0,
+        "avg_25_lowest": 769.22,
+        "available_items": 9
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 575.0,
+        "avg_25_lowest": 777.99,
+        "available_items": 9
       }
     ]
   },
@@ -27458,6 +29486,30 @@
         "from_price": 349.9,
         "avg_25_lowest": 389.47,
         "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 349.9,
+        "avg_25_lowest": 387.5,
+        "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 349.9,
+        "avg_25_lowest": 380.99,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 349.9,
+        "avg_25_lowest": 376.89,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 319.9,
+        "avg_25_lowest": 380.67,
+        "available_items": 32
       }
     ]
   },
@@ -27635,6 +29687,30 @@
         "from_price": 137.0,
         "avg_25_lowest": 155.56,
         "available_items": 42
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 137.0,
+        "avg_25_lowest": 154.19,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 137.0,
+        "avg_25_lowest": 152.5,
+        "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 137.0,
+        "avg_25_lowest": 154.08,
+        "available_items": 46
       }
     ]
   },
@@ -27977,6 +30053,18 @@
         "from_price": 1399.99,
         "avg_25_lowest": 2143.93,
         "available_items": 5
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 1399.99,
+        "avg_25_lowest": 2111.61,
+        "available_items": 6
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1399.99,
+        "avg_25_lowest": 2111.61,
+        "available_items": 6
       }
     ]
   },
@@ -28318,6 +30406,18 @@
         "scan_date": "2026-11-16",
         "from_price": 108.99,
         "avg_25_lowest": 130.21,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 108.99,
+        "avg_25_lowest": 130.49,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 108.99,
+        "avg_25_lowest": 130.01,
         "available_items": 50
       }
     ]
@@ -28838,6 +30938,24 @@
         "from_price": 400.0,
         "avg_25_lowest": 450.58,
         "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 400.0,
+        "avg_25_lowest": 460.43,
+        "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 400.0,
+        "avg_25_lowest": 460.41,
+        "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 400.0,
+        "avg_25_lowest": 458.76,
+        "available_items": 30
       }
     ]
   },
@@ -29014,6 +31132,30 @@
         "scan_date": "2026-11-16",
         "from_price": 129.9,
         "avg_25_lowest": 145.03,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 129.9,
+        "avg_25_lowest": 144.83,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 129.9,
+        "avg_25_lowest": 144.63,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 129.9,
+        "avg_25_lowest": 144.83,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 119.9,
+        "avg_25_lowest": 143.91,
         "available_items": 50
       }
     ]
@@ -29192,6 +31334,30 @@
         "from_price": 789.9,
         "avg_25_lowest": 1062.25,
         "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 789.9,
+        "avg_25_lowest": 1078.92,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 789.9,
+        "avg_25_lowest": 1069.56,
+        "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 786.69,
+        "avg_25_lowest": 975.27,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 786.69,
+        "avg_25_lowest": 1018.14,
+        "available_items": 27
       }
     ]
   },
@@ -29368,6 +31534,30 @@
         "scan_date": "2026-11-16",
         "from_price": 199.98,
         "avg_25_lowest": 265.49,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 199.98,
+        "avg_25_lowest": 264.31,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 200.0,
+        "avg_25_lowest": 266.36,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 200.0,
+        "avg_25_lowest": 262.61,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 200.0,
+        "avg_25_lowest": 264.47,
         "available_items": 24
       }
     ]
@@ -29546,6 +31736,30 @@
         "from_price": 70.0,
         "avg_25_lowest": 103.96,
         "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 70.0,
+        "avg_25_lowest": 103.96,
+        "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 70.0,
+        "avg_25_lowest": 103.96,
+        "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 80.0,
+        "avg_25_lowest": 105.39,
+        "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 95.0,
+        "avg_25_lowest": 109.09,
+        "available_items": 9
       }
     ]
   },
@@ -29723,6 +31937,30 @@
         "from_price": 289.0,
         "avg_25_lowest": 335.48,
         "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 289.0,
+        "avg_25_lowest": 331.02,
+        "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 289.0,
+        "avg_25_lowest": 345.96,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 289.0,
+        "avg_25_lowest": 326.66,
+        "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 274.99,
+        "avg_25_lowest": 325.32,
+        "available_items": 31
       }
     ]
   },
@@ -30407,6 +32645,18 @@
         "from_price": null,
         "avg_25_lowest": null,
         "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
       }
     ]
   },
@@ -30578,6 +32828,18 @@
         "from_price": 98.0,
         "avg_25_lowest": 127.87,
         "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 98.0,
+        "avg_25_lowest": 127.75,
+        "available_items": 47
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 115.0,
+        "avg_25_lowest": 128.51,
+        "available_items": 47
       }
     ]
   },
@@ -30746,6 +33008,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 64.99,
+        "avg_25_lowest": 69.33,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 64.99,
+        "avg_25_lowest": 69.33,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 64.99,
         "avg_25_lowest": 69.33,
         "available_items": 3
@@ -30926,6 +33200,30 @@
         "from_price": 1299.99,
         "avg_25_lowest": 1741.93,
         "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 1299.99,
+        "avg_25_lowest": 1741.61,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 1299.99,
+        "avg_25_lowest": 1748.48,
+        "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 1299.99,
+        "avg_25_lowest": 1752.93,
+        "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1299.99,
+        "avg_25_lowest": 1749.93,
+        "available_items": 23
       }
     ]
   },
@@ -31102,6 +33400,30 @@
         "scan_date": "2026-11-16",
         "from_price": 243.27,
         "avg_25_lowest": 305.28,
+        "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 243.27,
+        "avg_25_lowest": 305.99,
+        "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 243.27,
+        "avg_25_lowest": 309.41,
+        "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 243.27,
+        "avg_25_lowest": 300.68,
+        "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 239.99,
+        "avg_25_lowest": 303.12,
         "available_items": 19
       }
     ]
@@ -31457,6 +33779,30 @@
         "from_price": 285.0,
         "avg_25_lowest": 294.19,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 279.0,
+        "avg_25_lowest": 287.72,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 279.0,
+        "avg_25_lowest": 285.13,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 270.0,
+        "avg_25_lowest": 284.73,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 249.0,
+        "avg_25_lowest": 280.58,
+        "available_items": 50
       }
     ]
   },
@@ -31634,6 +33980,24 @@
         "from_price": 102.0,
         "avg_25_lowest": 117.58,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 102.0,
+        "avg_25_lowest": 119.6,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 102.0,
+        "avg_25_lowest": 115.28,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 102.0,
+        "avg_25_lowest": 108.92,
+        "available_items": 50
       }
     ]
   },
@@ -31805,6 +34169,18 @@
         "from_price": 148.71,
         "avg_25_lowest": 190.97,
         "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 148.71,
+        "avg_25_lowest": 185.21,
+        "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 155.0,
+        "avg_25_lowest": 184.08,
+        "available_items": 32
       }
     ]
   },
@@ -32147,6 +34523,12 @@
         "from_price": 4996.69,
         "avg_25_lowest": 4996.69,
         "available_items": 2
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 4996.69,
+        "avg_25_lowest": 4996.69,
+        "available_items": 2
       }
     ]
   },
@@ -32317,6 +34699,18 @@
         "scan_date": "2026-11-16",
         "from_price": 127.99,
         "avg_25_lowest": 146.64,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 127.99,
+        "avg_25_lowest": 146.57,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 127.99,
+        "avg_25_lowest": 147.61,
         "available_items": 50
       }
     ]
@@ -32660,6 +35054,18 @@
         "from_price": 465.0,
         "avg_25_lowest": 698.38,
         "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 600.0,
+        "avg_25_lowest": 683.33,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 600.0,
+        "avg_25_lowest": 690.33,
+        "available_items": 12
       }
     ]
   },
@@ -33002,6 +35408,30 @@
         "from_price": 389.0,
         "avg_25_lowest": 412.49,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 389.0,
+        "avg_25_lowest": 408.67,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 389.0,
+        "avg_25_lowest": 408.15,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 389.0,
+        "avg_25_lowest": 405.57,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 389.0,
+        "avg_25_lowest": 402.73,
+        "available_items": 50
       }
     ]
   },
@@ -33184,6 +35614,30 @@
         "scan_date": "2026-11-16",
         "from_price": 100.0,
         "avg_25_lowest": 113.74,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 100.0,
+        "avg_25_lowest": 114.54,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 100.0,
+        "avg_25_lowest": 114.48,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 100.0,
+        "avg_25_lowest": 111.63,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 99.0,
+        "avg_25_lowest": 112.26,
         "available_items": 50
       }
     ]
@@ -33527,6 +35981,18 @@
         "from_price": 949.9,
         "avg_25_lowest": 1039.22,
         "available_items": 8
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 949.9,
+        "avg_25_lowest": 1027.78,
+        "available_items": 10
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 949.9,
+        "avg_25_lowest": 1035.47,
+        "available_items": 8
       }
     ]
   },
@@ -33698,6 +36164,18 @@
         "from_price": 135.0,
         "avg_25_lowest": 186.05,
         "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 135.0,
+        "avg_25_lowest": 186.27,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 135.0,
+        "avg_25_lowest": 182.15,
+        "available_items": 24
       }
     ]
   },
@@ -33869,6 +36347,18 @@
         "from_price": 649.99,
         "avg_25_lowest": 739.95,
         "available_items": 9
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 666.66,
+        "avg_25_lowest": 716.36,
+        "available_items": 7
       }
     ]
   },
@@ -34045,6 +36535,30 @@
         "scan_date": "2026-11-16",
         "from_price": 375.0,
         "avg_25_lowest": 399.28,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 374.94,
+        "avg_25_lowest": 388.3,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 355.0,
+        "avg_25_lowest": 368.04,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 350.0,
+        "avg_25_lowest": 360.39,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 349.99,
+        "avg_25_lowest": 361.5,
         "available_items": 50
       }
     ]
@@ -34229,6 +36743,24 @@
         "from_price": 99.5,
         "avg_25_lowest": 108.25,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 102.99,
+        "avg_25_lowest": 111.03,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 99.9,
+        "avg_25_lowest": 110.4,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 99.9,
+        "avg_25_lowest": 108.79,
+        "available_items": 50
       }
     ]
   },
@@ -34405,6 +36937,18 @@
         "scan_date": "2026-11-16",
         "from_price": 195.0,
         "avg_25_lowest": 230.33,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 195.0,
+        "avg_25_lowest": 229.08,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 199.99,
+        "avg_25_lowest": 231.16,
         "available_items": 50
       }
     ]
@@ -34583,6 +37127,18 @@
         "from_price": 105.0,
         "avg_25_lowest": 126.82,
         "available_items": 39
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 105.0,
+        "avg_25_lowest": 127.78,
+        "available_items": 38
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 105.0,
+        "avg_25_lowest": 128.02,
+        "available_items": 37
       }
     ]
   },
@@ -34760,6 +37316,12 @@
         "from_price": 129.9,
         "avg_25_lowest": 161.82,
         "available_items": 32
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 129.9,
+        "avg_25_lowest": 163.78,
+        "available_items": 32
       }
     ]
   },
@@ -34928,6 +37490,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 59.0,
+        "avg_25_lowest": 64.98,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 59.0,
+        "avg_25_lowest": 64.98,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 59.0,
         "avg_25_lowest": 64.98,
         "available_items": 3
@@ -35102,6 +37676,18 @@
         "from_price": 440.0,
         "avg_25_lowest": 532.28,
         "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 440.0,
+        "avg_25_lowest": 540.42,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 440.0,
+        "avg_25_lowest": 539.65,
+        "available_items": 34
       }
     ]
   },
@@ -35273,6 +37859,18 @@
         "from_price": 145.0,
         "avg_25_lowest": 159.38,
         "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 145.0,
+        "avg_25_lowest": 158.14,
+        "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 145.0,
+        "avg_25_lowest": 157.75,
+        "available_items": 47
       }
     ]
   },
@@ -35444,6 +38042,18 @@
         "from_price": 149.9,
         "avg_25_lowest": 186.12,
         "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 160.0,
+        "avg_25_lowest": 194.64,
+        "available_items": 30
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 160.0,
+        "avg_25_lowest": 192.17,
+        "available_items": 30
       }
     ]
   },
@@ -35612,6 +38222,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 149.99,
+        "avg_25_lowest": 149.99,
+        "available_items": 2
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 149.99,
+        "avg_25_lowest": 149.99,
+        "available_items": 2
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 149.99,
         "avg_25_lowest": 149.99,
         "available_items": 2
@@ -35785,6 +38407,12 @@
         "scan_date": "2026-11-16",
         "from_price": 3500.0,
         "avg_25_lowest": 6476.59,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 3500.0,
+        "avg_25_lowest": 6477.15,
         "available_items": 12
       }
     ]
@@ -35969,6 +38597,30 @@
         "from_price": 450.0,
         "avg_25_lowest": 490.87,
         "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 450.0,
+        "avg_25_lowest": 490.2,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 449.99,
+        "avg_25_lowest": 488.52,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 456.78,
+        "avg_25_lowest": 489.18,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 456.78,
+        "avg_25_lowest": 489.82,
+        "available_items": 50
       }
     ]
   },
@@ -36151,6 +38803,30 @@
         "scan_date": "2026-11-16",
         "from_price": 139.99,
         "avg_25_lowest": 147.6,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 139.99,
+        "avg_25_lowest": 147.37,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 139.99,
+        "avg_25_lowest": 146.36,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 139.99,
+        "avg_25_lowest": 145.26,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 134.95,
+        "avg_25_lowest": 144.79,
         "available_items": 50
       }
     ]
@@ -36335,6 +39011,30 @@
         "from_price": 275.7,
         "avg_25_lowest": 308.84,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 275.7,
+        "avg_25_lowest": 309.0,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 275.7,
+        "avg_25_lowest": 309.56,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 275.7,
+        "avg_25_lowest": 310.92,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 275.7,
+        "avg_25_lowest": 314.53,
+        "available_items": 50
       }
     ]
   },
@@ -36517,6 +39217,30 @@
         "scan_date": "2026-11-16",
         "from_price": 70.0,
         "avg_25_lowest": 77.86,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 60.0,
+        "avg_25_lowest": 77.46,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 70.0,
+        "avg_25_lowest": 79.92,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 70.0,
+        "avg_25_lowest": 79.2,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 70.0,
+        "avg_25_lowest": 78.94,
         "available_items": 50
       }
     ]
@@ -36860,6 +39584,12 @@
         "from_price": 649.95,
         "avg_25_lowest": 751.56,
         "available_items": 10
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 649.95,
+        "avg_25_lowest": 764.7,
+        "available_items": 8
       }
     ]
   },
@@ -37037,6 +39767,30 @@
         "from_price": 630.0,
         "avg_25_lowest": 732.66,
         "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 630.0,
+        "avg_25_lowest": 731.86,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 630.0,
+        "avg_25_lowest": 731.86,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 600.0,
+        "avg_25_lowest": 722.85,
+        "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 650.0,
+        "avg_25_lowest": 728.25,
+        "available_items": 45
       }
     ]
   },
@@ -37214,6 +39968,30 @@
         "from_price": 138.0,
         "avg_25_lowest": 170.98,
         "available_items": 33
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 138.0,
+        "avg_25_lowest": 173.93,
+        "available_items": 34
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 138.0,
+        "avg_25_lowest": 172.04,
+        "available_items": 35
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 138.0,
+        "avg_25_lowest": 169.38,
+        "available_items": 36
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 139.0,
+        "avg_25_lowest": 177.05,
+        "available_items": 34
       }
     ]
   },
@@ -37391,6 +40169,24 @@
         "from_price": 50.0,
         "avg_25_lowest": 81.03,
         "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 50.0,
+        "avg_25_lowest": 80.23,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 50.0,
+        "avg_25_lowest": 80.23,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 50.0,
+        "avg_25_lowest": 81.16,
+        "available_items": 26
       }
     ]
   },
@@ -37568,6 +40364,24 @@
         "from_price": 219.99,
         "avg_25_lowest": 267.42,
         "available_items": 20
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 219.99,
+        "avg_25_lowest": 266.57,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 219.99,
+        "avg_25_lowest": 266.77,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 219.99,
+        "avg_25_lowest": 255.96,
+        "available_items": 19
       }
     ]
   },
@@ -37922,6 +40736,24 @@
         "from_price": 559.0,
         "avg_25_lowest": 595.12,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 585.0,
+        "avg_25_lowest": 596.02,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 583.94,
+        "avg_25_lowest": 593.98,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 586.39,
+        "avg_25_lowest": 594.58,
+        "available_items": 50
       }
     ]
   },
@@ -38105,6 +40937,30 @@
         "from_price": 118.5,
         "avg_25_lowest": 122.55,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 119.0,
+        "avg_25_lowest": 123.63,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 110.0,
+        "avg_25_lowest": 122.64,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 110.0,
+        "avg_25_lowest": 121.59,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 110.0,
+        "avg_25_lowest": 120.85,
+        "available_items": 50
       }
     ]
   },
@@ -38282,6 +41138,30 @@
         "from_price": 1501.0,
         "avg_25_lowest": 1731.24,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 1500.0,
+        "avg_25_lowest": 1730.04,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 1500.0,
+        "avg_25_lowest": 1679.72,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 1490.0,
+        "avg_25_lowest": 1621.47,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 1490.0,
+        "avg_25_lowest": 1617.87,
+        "available_items": 50
       }
     ]
   },
@@ -38452,6 +41332,24 @@
         "scan_date": "2026-11-16",
         "from_price": 5295.0,
         "avg_25_lowest": 6489.92,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 4999.0,
+        "avg_25_lowest": 6478.8,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 5265.0,
+        "avg_25_lowest": 6601.69,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 4999.0,
+        "avg_25_lowest": 6584.09,
         "available_items": 50
       }
     ]
@@ -38630,6 +41528,30 @@
         "from_price": 250.0,
         "avg_25_lowest": 295.37,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 250.0,
+        "avg_25_lowest": 294.16,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 250.0,
+        "avg_25_lowest": 293.59,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 250.0,
+        "avg_25_lowest": 294.99,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 250.0,
+        "avg_25_lowest": 294.18,
+        "available_items": 50
       }
     ]
   },
@@ -38807,6 +41729,30 @@
         "from_price": 165.0,
         "avg_25_lowest": 227.17,
         "available_items": 17
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 165.0,
+        "avg_25_lowest": 228.82,
+        "available_items": 15
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 165.0,
+        "avg_25_lowest": 226.89,
+        "available_items": 17
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 165.0,
+        "avg_25_lowest": 228.37,
+        "available_items": 15
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 165.0,
+        "avg_25_lowest": 226.6,
+        "available_items": 16
       }
     ]
   },
@@ -38984,6 +41930,30 @@
         "from_price": 240.0,
         "avg_25_lowest": 331.91,
         "available_items": 13
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 240.0,
+        "avg_25_lowest": 329.73,
+        "available_items": 13
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 240.0,
+        "avg_25_lowest": 332.8,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 240.0,
+        "avg_25_lowest": 331.2,
+        "available_items": 12
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 240.0,
+        "avg_25_lowest": 323.7,
+        "available_items": 12
       }
     ]
   },
@@ -39161,6 +42131,30 @@
         "from_price": 290.0,
         "avg_25_lowest": 321.55,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 274.95,
+        "avg_25_lowest": 319.14,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 295.0,
+        "avg_25_lowest": 324.94,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 274.95,
+        "avg_25_lowest": 319.54,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 273.0,
+        "avg_25_lowest": 316.55,
+        "available_items": 50
       }
     ]
   },
@@ -39332,6 +42326,30 @@
         "from_price": 1000.0,
         "avg_25_lowest": 1174.25,
         "available_items": 16
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 1000.0,
+        "avg_25_lowest": 1367.48,
+        "available_items": 15
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 999.99,
+        "avg_25_lowest": 1158.41,
+        "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 999.99,
+        "avg_25_lowest": 1314.2,
+        "available_items": 19
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 999.99,
+        "avg_25_lowest": 1163.5,
+        "available_items": 23
       }
     ]
   },
@@ -39503,6 +42521,30 @@
         "from_price": 189.0,
         "avg_25_lowest": 248.22,
         "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 189.0,
+        "avg_25_lowest": 244.82,
+        "available_items": 31
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 189.0,
+        "avg_25_lowest": 253.79,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 196.0,
+        "avg_25_lowest": 263.39,
+        "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 196.0,
+        "avg_25_lowest": 269.4,
+        "available_items": 26
       }
     ]
   },
@@ -39680,6 +42722,24 @@
         "from_price": 289.0,
         "avg_25_lowest": 329.96,
         "available_items": 24
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 289.0,
+        "avg_25_lowest": 336.09,
+        "available_items": 23
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 289.0,
+        "avg_25_lowest": 335.23,
+        "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 289.0,
+        "avg_25_lowest": 336.69,
+        "available_items": 26
       }
     ]
   },
@@ -39850,6 +42910,18 @@
         "scan_date": "2026-11-16",
         "from_price": 212.46,
         "avg_25_lowest": 258.79,
+        "available_items": 18
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 212.46,
+        "avg_25_lowest": 254.02,
+        "available_items": 18
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 239.0,
+        "avg_25_lowest": 262.38,
         "available_items": 18
       }
     ]
@@ -40022,6 +43094,18 @@
         "from_price": 259.99,
         "avg_25_lowest": 284.27,
         "available_items": 42
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 269.0,
+        "avg_25_lowest": 284.38,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 269.0,
+        "avg_25_lowest": 284.25,
+        "available_items": 45
       }
     ]
   },
@@ -40193,6 +43277,18 @@
         "from_price": 135.75,
         "avg_25_lowest": 152.28,
         "available_items": 48
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 135.75,
+        "avg_25_lowest": 153.16,
+        "available_items": 46
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 135.75,
+        "avg_25_lowest": 153.93,
+        "available_items": 43
       }
     ]
   },
@@ -40361,6 +43457,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 54.99,
+        "avg_25_lowest": 57.0,
+        "available_items": 2
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 54.99,
+        "avg_25_lowest": 57.0,
+        "available_items": 2
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 54.99,
         "avg_25_lowest": 57.0,
         "available_items": 2
@@ -40535,6 +43643,18 @@
         "from_price": 284.0,
         "avg_25_lowest": 325.91,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 284.0,
+        "avg_25_lowest": 329.66,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 284.0,
+        "avg_25_lowest": 329.34,
+        "available_items": 50
       }
     ]
   },
@@ -40705,6 +43825,18 @@
         "scan_date": "2026-11-16",
         "from_price": 135.0,
         "avg_25_lowest": 151.27,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 145.0,
+        "avg_25_lowest": 154.19,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 145.0,
+        "avg_25_lowest": 153.5,
         "available_items": 50
       }
     ]
@@ -41048,6 +44180,24 @@
         "from_price": 240.0,
         "avg_25_lowest": 265.58,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 240.0,
+        "avg_25_lowest": 265.91,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 240.0,
+        "avg_25_lowest": 273.5,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 240.0,
+        "avg_25_lowest": 275.47,
+        "available_items": 48
       }
     ]
   },
@@ -41390,6 +44540,18 @@
         "from_price": 349.0,
         "avg_25_lowest": 368.56,
         "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 349.0,
+        "avg_25_lowest": 365.72,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 349.0,
+        "avg_25_lowest": 366.9,
+        "available_items": 50
       }
     ]
   },
@@ -41558,6 +44720,12 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": null,
+        "avg_25_lowest": null,
+        "available_items": 0
+      },
+      {
+        "scan_date": "2026-12-03",
         "from_price": null,
         "avg_25_lowest": null,
         "available_items": 0
@@ -42074,6 +45242,12 @@
         "from_price": 8000.0,
         "avg_25_lowest": 10595.67,
         "available_items": 8
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 8300.0,
+        "avg_25_lowest": 10634.73,
+        "available_items": 8
       }
     ]
   },
@@ -42245,6 +45419,12 @@
         "from_price": 1490.0,
         "avg_25_lowest": 2366.29,
         "available_items": 14
+      },
+      {
+        "scan_date": "2026-12-03",
+        "from_price": 1490.0,
+        "avg_25_lowest": 2448.81,
+        "available_items": 12
       }
     ]
   },
@@ -42416,6 +45596,18 @@
         "from_price": 120.0,
         "avg_25_lowest": 133.13,
         "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 125.0,
+        "avg_25_lowest": 135.32,
+        "available_items": 50
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 125.0,
+        "avg_25_lowest": 136.85,
+        "available_items": 50
       }
     ]
   },
@@ -42584,6 +45776,18 @@
       },
       {
         "scan_date": "2026-11-16",
+        "from_price": 50.0,
+        "avg_25_lowest": 71.93,
+        "available_items": 4
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 50.0,
+        "avg_25_lowest": 71.93,
+        "available_items": 4
+      },
+      {
+        "scan_date": "2026-11-30",
         "from_price": 50.0,
         "avg_25_lowest": 71.93,
         "available_items": 4
@@ -42935,6 +46139,30 @@
         "from_price": 800.0,
         "avg_25_lowest": 969.37,
         "available_items": 26
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 800.0,
+        "avg_25_lowest": 968.21,
+        "available_items": 25
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 799.99,
+        "avg_25_lowest": 952.49,
+        "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 799.99,
+        "avg_25_lowest": 955.4,
+        "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 800.0,
+        "avg_25_lowest": 954.79,
+        "available_items": 27
       }
     ]
   },
@@ -43106,6 +46334,30 @@
         "from_price": 259.75,
         "avg_25_lowest": 309.27,
         "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 257.75,
+        "avg_25_lowest": 319.01,
+        "available_items": 27
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 257.75,
+        "avg_25_lowest": 311.95,
+        "available_items": 28
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 257.75,
+        "avg_25_lowest": 306.76,
+        "available_items": 29
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 259.75,
+        "avg_25_lowest": 300.69,
+        "available_items": 29
       }
     ]
   },
@@ -43277,6 +46529,30 @@
         "from_price": 348.0,
         "avg_25_lowest": 394.38,
         "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-19",
+        "from_price": 348.0,
+        "avg_25_lowest": 393.45,
+        "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-23",
+        "from_price": 348.0,
+        "avg_25_lowest": 395.54,
+        "available_items": 21
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 348.0,
+        "avg_25_lowest": 393.64,
+        "available_items": 22
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 348.0,
+        "avg_25_lowest": 393.22,
+        "available_items": 22
       }
     ]
   },
@@ -43448,6 +46724,18 @@
         "from_price": 920.0,
         "avg_25_lowest": 1898.97,
         "available_items": 5
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 920.0,
+        "avg_25_lowest": 2136.21,
+        "available_items": 4
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 929.95,
+        "avg_25_lowest": 2541.62,
+        "available_items": 3
       }
     ]
   },
@@ -43619,6 +46907,18 @@
         "from_price": 825.0,
         "avg_25_lowest": 1622.44,
         "available_items": 13
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 825.0,
+        "avg_25_lowest": 1622.44,
+        "available_items": 13
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 825.0,
+        "avg_25_lowest": 1749.71,
+        "available_items": 11
       }
     ]
   },
@@ -43790,6 +47090,18 @@
         "from_price": 390.0,
         "avg_25_lowest": 410.83,
         "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 370.0,
+        "avg_25_lowest": 397.45,
+        "available_items": 49
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 370.0,
+        "avg_25_lowest": 396.66,
+        "available_items": 50
       }
     ]
   },
@@ -43961,6 +47273,18 @@
         "from_price": 125.0,
         "avg_25_lowest": 143.36,
         "available_items": 43
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 130.0,
+        "avg_25_lowest": 143.36,
+        "available_items": 45
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 130.0,
+        "avg_25_lowest": 143.11,
+        "available_items": 46
       }
     ]
   },
@@ -44132,6 +47456,12 @@
         "from_price": 140.0,
         "avg_25_lowest": 171.95,
         "available_items": 40
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 148.0,
+        "avg_25_lowest": 174.67,
+        "available_items": 42
       }
     ]
   },
@@ -44303,6 +47633,18 @@
         "from_price": 55.0,
         "avg_25_lowest": 55.16,
         "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-26",
+        "from_price": 55.0,
+        "avg_25_lowest": 55.16,
+        "available_items": 3
+      },
+      {
+        "scan_date": "2026-11-30",
+        "from_price": 55.0,
+        "avg_25_lowest": 63.87,
+        "available_items": 4
       }
     ]
   }

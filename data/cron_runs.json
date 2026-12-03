@@ -2,23 +2,23 @@
   {
     "id": 25,
     "started_at": "2026-12-03T05:00:06.476483",
-    "finished_at": "2026-12-03T06:10:12.859470",
+    "finished_at": "2026-12-03T09:33:28.276290",
     "status": "partial",
-    "products_scanned": 255,
+    "products_scanned": 23,
     "products_with_prices": 6,
     "products_out_of_stock": 1,
-    "products_failed": 245,
+    "products_failed": 238,
     "notes": [
-      "Error: Star Trek Collector Booster Box: parse still failing - No articleRow divs found - CardMarket HTML st",
-      "Error: Star Trek Play Booster Box: parse still failing - No articleRow divs found - CardMarket HTML structu",
+      "Error: Star Trek Collector Booster Box: No articleRow divs found - CardMarket HTML structure may have chang",
+      "Error: Star Trek Play Booster Box: No articleRow divs found - CardMarket HTML structure may have changed",
       "Star Trek Collector Booster Box: No articleRow divs found - CardMarket HTML structure may have chang"
     ],
     "auto_fix": {
       "retried": 0,
-      "recovered": 3,
-      "still_failed": 245,
+      "recovered": 10,
+      "still_failed": 228,
       "fetch_failures": 0,
-      "parse_failures": 248,
+      "parse_failures": 238,
       "redirect_failures": 0
     }
   },

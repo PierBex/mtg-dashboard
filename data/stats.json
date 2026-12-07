@@ -1,7 +1,7 @@
 {
   "total_sets": 169,
   "total_products": 275,
-  "total_snapshots": 7576,
+  "total_snapshots": 7825,
   "products_with_prices": 247,
   "products_out_of_stock": 8,
   "type_breakdown": {
@@ -14,9 +14,9 @@
   },
   "last_crawl": {
     "job_name": "mtg_cron_run",
-    "finished_at": "2026-12-03T06:10:12.858258",
+    "finished_at": "2026-12-07T08:58:11.120738",
     "status": "partial",
     "products_scanned": 255
   },
-  "exported_at": "2026-12-03"
+  "exported_at": "2026-12-07"
 }

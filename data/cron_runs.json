@@ -2,23 +2,23 @@
   {
     "id": 26,
     "started_at": "2026-12-07T05:00:11.069749",
-    "finished_at": "2026-12-07T08:58:11.121117",
+    "finished_at": "2026-12-10T08:04:35.222488",
     "status": "partial",
-    "products_scanned": 255,
+    "products_scanned": 247,
     "products_with_prices": 241,
     "products_out_of_stock": 8,
-    "products_failed": 6,
+    "products_failed": 1,
     "notes": [
-      "Error: Marvel's Spider-Man Play Booster Box: maintenance_page (HTML saved for inspection)",
-      "Error: The Lost Caverns of Ixalan Set Booster Box: maintenance_page (HTML saved for inspection)",
-      "Avatar: The Last Airbender Collector Booster Box: Excluded 3 outlier listing(s) from avg_25: [350.0,"
+      "Error: Marvel's Spider-Man Play Booster Box: No articleRow divs found - CardMarket HTML structure may have ",
+      "Avatar: The Last Airbender Collector Booster Box: Excluded 3 outlier listing(s) from avg_25: [350.0,",
+      "Marvel's Spider-Man Play Booster Box: No articleRow divs found - CardMarket HTML structure may have "
     ],
     "auto_fix": {
       "retried": 0,
-      "recovered": 0,
-      "still_failed": 6,
+      "recovered": 1,
+      "still_failed": 0,
       "fetch_failures": 0,
-      "parse_failures": 6,
+      "parse_failures": 1,
       "redirect_failures": 0
     }
   },

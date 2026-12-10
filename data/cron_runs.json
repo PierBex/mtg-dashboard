@@ -1,5 +1,28 @@
 [
   {
+    "id": 27,
+    "started_at": "2026-12-10T05:00:14.863815",
+    "finished_at": "2026-12-10T08:09:02.983044",
+    "status": "ok",
+    "products_scanned": 255,
+    "products_with_prices": 236,
+    "products_out_of_stock": 8,
+    "products_failed": 0,
+    "notes": [
+      "Star Trek Play Booster Box: No articleRow divs found - CardMarket HTML structure may have changed",
+      "The Hobbit Collector Booster Box: Excluded 1 outlier listing(s) from avg_25: [550.0] (range: \u20ac560.30",
+      "Matches fixed"
+    ],
+    "auto_fix": {
+      "retried": 0,
+      "recovered": 11,
+      "still_failed": 0,
+      "fetch_failures": 0,
+      "parse_failures": 11,
+      "redirect_failures": 0
+    }
+  },
+  {
     "id": 26,
     "started_at": "2026-12-07T05:00:11.069749",
     "finished_at": "2026-12-10T08:04:35.222488",
@@ -175,22 +198,6 @@
       "Star Trek Collector Booster Box: Excluded 1 outlier listing(s) from avg_25: [599.99] (range: \u20ac417.55",
       "Star Trek Play Booster Box: Excluded 1 outlier listing(s) from avg_25: [219.9] (range: \u20ac92.25-\u20ac210.6",
       "Discovery: 275 found"
-    ],
-    "auto_fix": null
-  },
-  {
-    "id": 17,
-    "started_at": "2026-10-08T05:00:55.352513",
-    "finished_at": "2026-10-08T07:29:16.624401",
-    "status": "ok",
-    "products_scanned": 255,
-    "products_with_prices": 248,
-    "products_out_of_stock": 7,
-    "products_failed": 0,
-    "notes": [
-      "Star Trek Collector Booster Box: Excluded 1 outlier listing(s) from avg_25: [599.99] (range: \u20ac410.05",
-      "Star Trek Play Booster Box: Excluded 1 outlier listing(s) from avg_25: [219.9] (range: \u20ac99.07-\u20ac205.6",
-      "Matches fixed"
     ],
     "auto_fix": null
   }

@@ -1,12 +1,12 @@
 {
   "total_sets": 169,
-  "total_products": 275,
+  "total_products": 255,
   "total_snapshots": 8080,
   "products_with_prices": 247,
   "products_out_of_stock": 8,
   "type_breakdown": {
-    "Collector Booster Box": 53,
-    "Draft Booster Box": 160,
+    "Collector Booster Box": 52,
+    "Draft Booster Box": 141,
     "Jumpstart Booster Box": 11,
     "Play Booster Box": 20,
     "Set Booster Box": 18,
@@ -14,9 +14,9 @@
   },
   "last_crawl": {
     "job_name": "mtg_cron_run",
-    "finished_at": "2026-12-10T08:09:02.982834",
-    "status": "ok",
+    "finished_at": "2026-12-14T06:47:20.032723",
+    "status": "partial",
     "products_scanned": 255
   },
-  "exported_at": "2026-12-10"
+  "exported_at": "2026-12-14"
 }

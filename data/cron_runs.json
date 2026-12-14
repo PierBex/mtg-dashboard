@@ -1,8 +1,31 @@
 [
   {
+    "id": 28,
+    "started_at": "2026-12-14T05:00:21.562948",
+    "finished_at": "2026-12-14T06:47:20.035614",
+    "status": "partial",
+    "products_scanned": 255,
+    "products_with_prices": 0,
+    "products_out_of_stock": 0,
+    "products_failed": 255,
+    "notes": [
+      "Error: Star Trek Collector Booster Box: retry fetch failed (status=0)",
+      "Error: Star Trek Play Booster Box: retry fetch failed (status=0)",
+      "Discovery: 0 found"
+    ],
+    "auto_fix": {
+      "retried": 255,
+      "recovered": 0,
+      "still_failed": 255,
+      "fetch_failures": 255,
+      "parse_failures": 0,
+      "redirect_failures": 0
+    }
+  },
+  {
     "id": 27,
     "started_at": "2026-12-10T05:00:14.863815",
-    "finished_at": "2026-12-10T08:09:02.983044",
+    "finished_at": "2026-12-10T08:09:07.725697",
     "status": "ok",
     "products_scanned": 255,
     "products_with_prices": 236,
@@ -184,21 +207,5 @@
       "parse_failures": 1,
       "redirect_failures": 0
     }
-  },
-  {
-    "id": 18,
-    "started_at": "2026-10-12T05:00:36.020713",
-    "finished_at": "2026-10-12T07:47:05.332327",
-    "status": "ok",
-    "products_scanned": 255,
-    "products_with_prices": 247,
-    "products_out_of_stock": 8,
-    "products_failed": 0,
-    "notes": [
-      "Star Trek Collector Booster Box: Excluded 1 outlier listing(s) from avg_25: [599.99] (range: \u20ac417.55",
-      "Star Trek Play Booster Box: Excluded 1 outlier listing(s) from avg_25: [219.9] (range: \u20ac92.25-\u20ac210.6",
-      "Discovery: 275 found"
-    ],
-    "auto_fix": null
   }
 ]
